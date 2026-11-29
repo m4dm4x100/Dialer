@@ -8,7 +8,7 @@ Pushes to `main` and pull requests run the Android GitHub Actions build. The APK
 
 Requirements: Android Studio / JDK 17 / Android SDK 35.
 
-Open the project in Android Studio or run `./gradlew assembleDebug`.
+Open the project in Android Studio or run `gradle assembleDebug` (or use Android Studio).
 
 ## Install
 
